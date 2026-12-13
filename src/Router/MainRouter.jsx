@@ -10,6 +10,14 @@ import Manufacturing from "../components/Manufacturing";
 import Blog from "../pages/Blog";
 import PolicyPage from "../pages/PolicyPage";
 import NotFound from "../pages/NotFound";
+import {
+  AboutPage,
+  LangaBlouseCategoryPage,
+  MysuruLocationPage,
+  PattuLangaCategoryPage,
+  PattuPavadaCategoryPage,
+  SizeGuidePage,
+} from "../pages/SeoLandingRoutes";
 
 const LazyBlogPost = lazy(() => import("../pages/BlogPost"));
 
@@ -33,6 +41,12 @@ const MainRouter = ({ prerenderBlogPost }) => {
       <Route path="/manufacturing" element={<Manufacturing />} />
       <Route path="/collection" element={<CollectionsFull />} />
       <Route path="/contact" element={<ContactSection />} />
+      <Route path="/about" element={<AboutPage />} />
+      <Route path="/size-guide" element={<SizeGuidePage />} />
+      <Route path="/collections/pattu-pavada" element={<PattuPavadaCategoryPage />} />
+      <Route path="/collections/pattu-langa" element={<PattuLangaCategoryPage />} />
+      <Route path="/collections/langa-blouse" element={<LangaBlouseCategoryPage />} />
+      <Route path="/locations/mysuru" element={<MysuruLocationPage />} />
       <Route path="/privacy" element={<PolicyPage type="privacy" />} />
       <Route path="/terms" element={<PolicyPage type="terms" />} />
       <Route path="/shipping-returns" element={<PolicyPage type="shipping-returns" />} />

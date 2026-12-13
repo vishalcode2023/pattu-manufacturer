@@ -247,6 +247,84 @@ export const ROUTES = {
       ["Contact", "/contact"],
     ],
   },
+  "/about": {
+    primaryKeyword: "Pattu Pavada manufacturer Mysuru",
+    title: "About Pattu Pavadas | Pattu Pavada Manufacturer",
+    description:
+      "Learn about Pattu Pavadas, an Ethnic Collections traditional girls' wear manufacturer supplying pattu pavada and pattu langa in Mysuru and across India.",
+    keywords: "Pattu Pavadas, pattu pavada manufacturer Mysuru, South Indian ethnic wear manufacturer",
+    changefreq: "monthly",
+    priority: "0.7",
+    lastmod: "2026-12-13",
+    breadcrumb: [["Home", "/"], ["About", "/about"]],
+  },
+  "/size-guide": {
+    primaryKeyword: "pattu pavada size guide for girls",
+    title: "Pattu Pavada Size Guide for Girls",
+    description:
+      "Use a practical pattu pavada size guide for girls to measure waist, skirt length and blouse fit before ordering.",
+    keywords: "pattu pavada size chart, pattu pavada measurements, girls pattu langa size",
+    changefreq: "monthly",
+    priority: "0.7",
+    lastmod: "2026-12-13",
+    breadcrumb: [["Home", "/"], ["Size Guide", "/size-guide"]],
+  },
+  "/collections/pattu-pavada": {
+    primaryKeyword: "pattu pavada collection",
+    title: "Pattu Pavada Collection | Pattu Pavadas",
+    description:
+      "Explore pattu pavada and pattu pavadai styles for girls, with retail and wholesale enquiries across India.",
+    keywords: "pattu pavada collection, pattu pavadai collection, girls pattu pavada",
+    changefreq: "weekly",
+    priority: "0.8",
+    lastmod: "2026-12-13",
+    breadcrumb: [
+      ["Home", "/"],
+      ["Collection", "/collection"],
+      ["Pattu Pavada", "/collections/pattu-pavada"],
+    ],
+  },
+  "/collections/pattu-langa": {
+    primaryKeyword: "pattu langa collection",
+    title: "Pattu Langa & Langa Blouse Collection",
+    description:
+      "Explore pattu langa and langa blouse styles for girls, with pattu pavada regional terminology and trade enquiry support.",
+    keywords: "pattu langa collection, langa blouse collection, uddalanga collection",
+    changefreq: "weekly",
+    priority: "0.8",
+    lastmod: "2026-12-13",
+    breadcrumb: [
+      ["Home", "/"],
+      ["Collection", "/collection"],
+      ["Pattu Langa", "/collections/pattu-langa"],
+    ],
+  },
+  "/collections/langa-blouse": {
+    primaryKeyword: "langa blouse collection",
+    title: "Langa Blouse Collection | Pattu Pavadas",
+    description:
+      "Explore coordinating and contrast langa blouse options for pattu pavada and pattu langa sets.",
+    keywords: "langa blouse, matching langa blouse, pattu langa blouse",
+    changefreq: "monthly",
+    priority: "0.7",
+    lastmod: "2026-12-13",
+    breadcrumb: [
+      ["Home", "/"],
+      ["Collection", "/collection"],
+      ["Langa Blouse", "/collections/langa-blouse"],
+    ],
+  },
+  "/locations/mysuru": {
+    primaryKeyword: "pattu pavada manufacturer Mysuru",
+    title: "Pattu Pavada Manufacturer Mysuru",
+    description:
+      "Visit or contact Pattu Pavadas and Ethnic Collections in Mysuru for pattu pavada, pattu langa, retail and wholesale enquiries.",
+    keywords: "pattu pavada Mysuru, pattu langa Mysuru, Ethnic Collections Mysuru",
+    changefreq: "monthly",
+    priority: "0.7",
+    lastmod: "2026-12-13",
+    breadcrumb: [["Home", "/"], ["Mysuru", "/locations/mysuru"]],
+  },
   "/privacy": {
     primaryKeyword: "Pattu Pavadas privacy policy",
     title: "Privacy Policy | Pattu Pavadas",
@@ -416,6 +494,21 @@ export const websiteSchema = () => ({
   publisher: { "@id": `${SITE_URL}/#organization` },
 });
 
+export const webPageSchema = (path) => {
+  const route = ROUTES[path];
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${absUrl(path)}#webpage`,
+    url: absUrl(path),
+    name: route.title,
+    description: route.description,
+    inLanguage: "en-IN",
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: { "@id": `${SITE_URL}/#organization` },
+  };
+};
+
 export const breadcrumbSchema = (items) => ({
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -515,6 +608,7 @@ export const articleSchema = (path = "/blog") => {
 export function schemasFor(path) {
   const r = getRouteSeo(path);
   const out = [organizationSchema(), websiteSchema()];
+  if (r) out.push(webPageSchema(path));
   if (r.breadcrumb && r.breadcrumb.length > 1) out.push(breadcrumbSchema(r.breadcrumb));
   if (path === "/") out.push(categoryCollectionSchema(path));
   if (path === "/collection" || path === "/b2c" || path === "/b2b") {

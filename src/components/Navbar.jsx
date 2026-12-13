@@ -4,11 +4,13 @@ import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { BRAND_NAME, BRAND_TAGLINE, getWhatsAppLink } from "../config/site";
 import { ZariDivider } from "./Decorative";
+import { track } from "@vercel/analytics";
 
 const NAV_ITEMS = [
   { label: "Home", to: "/" },
   { label: "Wholesale (B2B)", to: "/b2b" },
   { label: "Shop (B2C)", to: "/b2c" },
+  { label: "Size Guide", to: "/size-guide" },
   { label: "Blog", to: "/blog" },
   { label: "Contact", to: "/contact" },
 ];
@@ -122,6 +124,12 @@ export default function Navbar({ variant = "dark" }) {
             href={getWhatsAppLink(
               "Hi, I'd like to enquire about your Pattu Langa manufacturing.",
             )}
+            onClick={() =>
+              track("mobile_whatsapp_click", { page: window.location.pathname })
+            }
+            onClick={() =>
+              track("header_whatsapp_click", { page: window.location.pathname })
+            }
             target="_blank"
             rel="noopener noreferrer"
             className={`inline-flex items-center rounded-sm px-6 py-3 font-body text-sm font-semibold tracking-wide transition-all duration-300 border ${buttonColor}`}

@@ -2,6 +2,7 @@
 import { Link } from "react-router-dom";
 import { BRAND_NAME, CONTACT, RETAIL_COUNTER } from "../config/site";
 import { ZariDivider, InstagramGlyph } from "./Decorative";
+import { track } from "@vercel/analytics";
 
 const RETAIL_PHONES = [
   { label: "9916760001", href: "tel:+919916760001" },
@@ -40,6 +41,7 @@ export default function Footer() {
             </a>
             <a
               href={`mailto:${CONTACT.email}`}
+              onClick={() => track("footer_email_click", { page: window.location.pathname })}
               aria-label="Email us"
               className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-charcoal/25 hover:border-wine hover:text-wine transition-colors"
             >
@@ -47,6 +49,7 @@ export default function Footer() {
             </a>
             <a
               href={`tel:${CONTACT.phone}`}
+              onClick={() => track("footer_phone_click", { page: window.location.pathname })}
               aria-label="Call us"
               className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-charcoal/25 hover:border-wine hover:text-wine transition-colors"
             >
@@ -79,6 +82,21 @@ export default function Footer() {
             <li>
               <Link to="/manufacturing" className="hover:text-wine transition-colors">
                 Pattu Pavada Manufacturing
+              </Link>
+            </li>
+            <li>
+              <Link to="/about" className="hover:text-wine transition-colors">
+                About Pattu Pavadas
+              </Link>
+            </li>
+            <li>
+              <Link to="/size-guide" className="hover:text-wine transition-colors">
+                Pattu Pavada Size Guide
+              </Link>
+            </li>
+            <li>
+              <Link to="/locations/mysuru" className="hover:text-wine transition-colors">
+                Pattu Pavada Manufacturer Mysuru
               </Link>
             </li>
             <li>
