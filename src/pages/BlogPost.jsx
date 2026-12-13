@@ -56,7 +56,7 @@ export default function BlogPost() {
                 {content.intro}
               </p>
               <p className="mt-5 font-body text-sm text-charcoal/60">
-                By Pattu Pavadas · Reviewed and updated 13 December 2026
+                By Pattu Pavadas · Published 13 December 2026 · Updated 13 December 2026
               </p>
             </div>
           </header>

@@ -471,4 +471,343 @@ export const BLOG_POSTS = [
       },
     ],
   },
+  {
+    slug: "pattu-pavada-for-birthday",
+    primaryKeyword: "pattu pavada for birthday girl",
+    title: "Pattu Pavada for a Birthday: A Family Guide",
+    description:
+      "Plan a comfortable birthday pattu pavada with the right fit, fabric, styling, budget and delivery timeline for a girl.",
+    intro:
+      "A birthday is often one of the first occasions where a child wears a complete traditional outfit. A pattu pavada or pattu langa can look festive while staying comfortable through photographs, cake cutting and play. This guide explains how families can choose the right set without relying on age labels or a product photo alone.",
+    sections: [
+      {
+        heading: "Choose comfort before decoration",
+        paragraphs: [
+          "Before choosing embroidery or a zari border, consider how long the child will wear the outfit and what activities are planned. A first birthday may involve sitting, crawling or being carried, while an older child may dance or play. Look for a soft lining, a secure waistband and blouse openings that do not pinch. A heavy design can be visually attractive but uncomfortable if the child becomes tired or overheated.",
+          "Ask the seller to describe the fabric and weight rather than assuming that a silk-look or pattu fabric has the same feel in every garment. Confirm the closure, skirt length and whether the blouse is a separate piece. For active celebrations, avoid loose decorative parts that can catch or detach. A birthday outfit should support the child throughout the day, not only look good in one photograph.",
+        ],
+      },
+      {
+        heading: "Select the right size",
+        paragraphs: [
+          "Take the waist, desired skirt length and blouse measurements recommended by the seller. Age charts are a starting point because children vary in height and build. If the outfit is purchased several weeks ahead, recheck measurements close to the birthday because growth can change the fit. Do not choose a very large size merely for future use; excess length can be unsafe around stairs and activity areas.",
+          "Confirm whether the measurement refers to the child's body or the finished garment. Keep the seller's reply with the order details. If an adjustment is possible, ask about cost and lead time before paying. Retail buyers can review the [girls' pattu pavada collection](/b2c) and send the required size details through the [contact page](/contact).",
+        ],
+      },
+      {
+        heading: "Plan colour and accessories",
+        paragraphs: [
+          "Choose a colour that photographs well under the actual venue lighting and suits the child's preference. Pastels, reds, greens and traditional contrast combinations can all work. Confirm the exact blouse and skirt colours, because online screens may alter shades. Keep accessories secure and age appropriate, and avoid heavy jewellery or sharp hairpieces for younger children.",
+          "A simple blouse, matching davani or comfortable footwear is often more practical than elaborate styling. Test the complete look before the event and keep a familiar backup outfit nearby for very young children. The goal is an outfit that feels special while allowing the child to enjoy the celebration.",
+        ],
+      },
+      {
+        heading: "Plan delivery and fittings",
+        paragraphs: [
+          "Place the order early enough to allow delivery, a fitting and a possible alteration. Ask whether the design is ready to ship or made to order. Save the expected dispatch date separately from the courier arrival date. A buffer is especially useful before a fixed birthday date because external transport delays cannot always be controlled.",
+          "Before payment, confirm the exact design, quantity, size, pieces included, price, delivery charge and defect or exchange terms. Written order details help avoid misunderstandings. Boutiques planning several birthday looks can discuss [wholesale pattu pavada supply](/b2b) for a suitable size and colour assortment.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Which pattu pavada is best for a girl's birthday?",
+        a: "Choose a comfortable, correctly sized set with a soft lining and secure finish. The best design depends on the child's age, venue and activity plan.",
+      },
+      {
+        q: "How early should I order a birthday pattu pavada?",
+        a: "Order early enough to allow dispatch, courier transit and a fitting or alteration before the birthday.",
+      },
+      {
+        q: "Can I buy a birthday pattu pavada online?",
+        a: "Yes. Confirm the fabric, exact colour, measurements, included pieces, delivery date and order terms with the seller before paying.",
+      },
+    ],
+  },
+  {
+    slug: "pattu-pavada-for-diwali",
+    primaryKeyword: "pattu pavada for Diwali",
+    title: "Choosing a Pattu Pavada for Diwali",
+    description:
+      "Plan a safe, comfortable Diwali pattu pavada for a girl, including fabric, fit, colour, family visits and festive care.",
+    intro:
+      "Diwali is a bright, family-focused celebration that can include travel, prayers, meals and photographs. A pattu pavada or pattu langa should be chosen with both tradition and everyday comfort in mind. This guide helps families evaluate fabric, sizing, styling and the practical details that make a festive outfit easier to wear.",
+    sections: [
+      {
+        heading: "Consider the full Diwali schedule",
+        paragraphs: [
+          "The outfit may be worn across several activities and for several hours. Consider the weather, travel, sitting on floors or chairs, and the time around lamps or food. Choose a skirt length that does not catch underfoot and a blouse that allows normal arm movement. The child should be able to move confidently rather than being restricted by a heavy drape or tight fastening.",
+          "Ask about lining and fabric weight, especially for younger children. Silk-look materials may feel different from pure silk and can be easier to manage, but the exact construction matters. Confirm whether the set includes the blouse and any davani or voni before comparing it with another design.",
+        ],
+      },
+      {
+        heading: "Select a colour and safe finish",
+        paragraphs: [
+          "Traditional reds, greens, golds and jewel tones suit many Diwali celebrations. However, the wearer’s preference and the rest of the family's dress plan can guide the final choice. Ask for current natural-light photographs and confirm both blouse and skirt colours. Avoid loose embellishments that can catch on accessories or furniture.",
+          "Around lamps and candles, keep loose fabric and drapes under supervision and choose footwear with reliable grip. Jewellery and hair accessories should be light and secure. A comfortable festive outfit is more memorable than an elaborate arrangement that is difficult to manage.",
+        ],
+      },
+      {
+        heading: "Check fit and product details",
+        paragraphs: [
+          "Take measurements according to the size chart and do not rely only on an age label. Confirm waist, skirt length and blouse dimensions before payment. If the order is made in advance, recheck it close to the celebration if the child is growing. Save the size confirmation and product details in writing.",
+          "Before ordering, ask whether there is a lining, which pieces are included, how the closure works and whether an adjustment is available. Compare like with like using the [girls' collection](/b2c), the [full collection](/collection) or a direct [order enquiry](/contact).",
+        ],
+      },
+      {
+        heading: "Prepare and care for the outfit",
+        paragraphs: [
+          "Try the complete outfit before Diwali and keep it away from smoke, oil, hot surfaces and open flames. Return to the care label after wearing; do not assume every festive fabric can be washed at home. Air and store the garment only when completely dry.",
+          "For fabric and zari guidance, read [How to Care for a Silk Pattu Pavada](/blog/care-for-silk-pavada). Careful handling protects the skirt, blouse and border after the celebration.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What should a girl wear for Diwali?",
+        a: "A comfortable pattu pavada or pattu langa is a traditional option. Confirm the exact fit, fabric and included pieces.",
+      },
+      {
+        q: "Are silk-look pavadas suitable for Diwali?",
+        a: "Silk-look sets can be suitable if their fabric, lining and finish match the comfort and care requirements of the event.",
+      },
+      {
+        q: "How can I protect a festive outfit around lamps?",
+        a: "Keep loose drapes supervised, away from flames and positioned so the wearer can move safely. Follow the maker's fabric and care guidance.",
+      },
+    ],
+  },
+  {
+    slug: "pattu-pavada-for-wedding",
+    primaryKeyword: "pattu pavada for wedding",
+    title: "Pattu Pavada for a Wedding: Family Selection Guide",
+    description:
+      "Choose a wedding pattu pavada or pattu langa for a girl with practical guidance on fit, style, comfort, timing and care.",
+    intro:
+      "A wedding outfit must remain comfortable through ceremonies, meals and photographs. A pattu pavada or pattu langa can offer a traditional South Indian look for a girl, but the right choice depends on measurements, garment construction and the event plan. This guide focuses on practical selection without promoting an unnecessary or impractical purchase.",
+    sections: [
+      {
+        heading: "Match the outfit to the ceremony",
+        paragraphs: [
+          "The type of ceremony affects the ideal outfit. A long reception may require an easier walking fit, while a shorter religious ceremony may allow a more decorative border or drape. Ask whether the set includes a blouse and davani, and confirm the design, shade and size. A traditional name can vary by region, so describe the exact pieces you want rather than relying on one label.",
+          "If there are stairs, long seating periods or outdoor activities, avoid excess length and complicated fastenings. For older girls, a coordinated langa davani or half-saree style may suit the occasion, while a simple pavada set can be more comfortable for a younger child.",
+        ],
+      },
+      {
+        heading: "Inspect fabric and finishing",
+        paragraphs: [
+          "Ask for the shell fabric, lining and border details before buying. Check stitching around the waistband, blouse seams and hems, and confirm how embellishments are attached. A beautiful photograph cannot prove that the lining is comfortable or that a border is securely finished.",
+          "For a family order, save the product description and clear photographs. This makes it easier to compare the delivered set with the agreed design. If current stock differs, ask for written approval before production or dispatch.",
+        ],
+      },
+      {
+        heading: "Get the measurements confirmed",
+        paragraphs: [
+          "Measure the child according to the seller's instructions and allow time for a fitting. The wedding date may leave less time for alterations, so confirm availability and dispatch early. Use waist, skirt length and blouse measurements rather than choosing only by age.",
+          "If a made-to-measure blouse is included, confirm the measurement method and keep a copy of the final figures. Try the full set with suitable footwear before the ceremony. The [size guide](/blog/pattu-pavada-size-chart-girls) explains what to record before ordering.",
+        ],
+      },
+      {
+        heading: "Plan the complete look",
+        paragraphs: [
+          "Coordinate footwear, jewellery and a davani only after checking comfort. Secure hair accessories and pins carefully. Avoid jewellery or decorations that can snag fabric or make young children uncomfortable. The complete look should allow sitting, eating, movement and photographs.",
+          "Families can browse the [pattu pavada and pattu langa collection](/collection) and ask for current wedding styles through [Ethnic Collections](/contact). Boutiques can discuss repeat availability and size runs through [wholesale supply](/b2b).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What type of pattu pavada is suitable for a wedding?",
+        a: "Choose based on the child's age, ceremony length, comfort and the pieces included. A skirt-and-blouse set or langa davani may suit different occasions.",
+      },
+      {
+        q: "How early should a wedding pattu pavada be ordered?",
+        a: "Order early enough for production, delivery and alterations. Confirm the current lead time directly with the seller.",
+      },
+      {
+        q: "Should wedding outfits be made to size?",
+        a: "Made-to-measure may improve fit, but the seller should confirm measurements, alteration terms and delivery timing before payment.",
+      },
+    ],
+  },
+  {
+    slug: "private-label-pattu-pavada",
+    primaryKeyword: "private label pattu pavada manufacturer",
+    title: "Private Label Pattu Pavada: A Boutique Checklist",
+    description:
+      "A practical guide to private-label pattu pavada manufacturing, including MOQ, labels, packaging, samples, quality and repeat orders.",
+    intro:
+      "Private-label pattu pavada and pattu langa sourcing allows boutiques to sell traditional girls' wear under their own brand. The arrangement must cover product specifications, legal and packaging details, quality checks and repeat supply. This guide explains the questions a boutique should resolve before approving a private-label order.",
+    sections: [
+      {
+        heading: "Confirm the product and target customer",
+        paragraphs: [
+          "Define the age range, size mix, preferred fabric, garment pieces and price position before discussing labels or packaging. Private label does not improve a product that has unclear specifications. Agree the exact design, whether the blouse is included, and the type of border or embellishment.",
+          "A manufacturer can present available options, but the boutique should verify that the range suits its customer. Use customer enquiries and previous sales, when available. Retail claims should match the delivered product and approved description.",
+        ],
+      },
+      {
+        heading: "Review samples and production consistency",
+        paragraphs: [
+          "A sample should represent the material, colour finish, stitching, size and labels used for the production order. Inspect it for closure quality, lining, seam finishing and border attachment. Ask whether production photographs or an approved pre-dispatch inspection are possible.",
+          "Clarify acceptable variation in colour, pattern placement and minor finishing. A written approval sample helps reduce disputes. Confirm whether repeat orders can match the same fabric and finish.",
+        ],
+      },
+      {
+        heading: "Define labels and packaging",
+        paragraphs: [
+          "Agree whether the product will carry a neck label, care label, size label, hang tag or barcoded tag. Provide approved artwork and confirm print quality, placement and label language. For children's garments, avoid loose or sharp attachments and verify that branding does not damage the fabric.",
+          "Discuss polybags, tissue, cartons, product folding and custom packaging. Confirm who supplies artwork and packaging stock, whether samples are required and whether packaging costs are included. Trade buyers can begin with the [B2B pattu pavada page](/b2b).",
+        ],
+      },
+      {
+        heading: "Set MOQ, quotation and lead time",
+        paragraphs: [
+          "Confirm MOQ by design, colour or total quantity and whether sizes can be mixed. A lower unit price may require larger volume or changes in packaging. Ask for a written quote covering unit price, custom charges, shipping, taxes, payment terms and validity.",
+          "Define artwork approval, sampling, production, quality checks and dispatch as separate stages. Use a realistic delivery date and allow time for courier transit. The [boutique buying guide](/blog/wholesale-pattu-pavada-boutiques) explains how to evaluate the complete landed cost.",
+        ],
+      },
+      {
+        heading: "Agree defect and repeat-order procedures",
+        paragraphs: [
+          "Document how defects, shortages and colour discrepancies are reported. Confirm the evidence required, reporting period and remedy. Keep pre-dispatch and incoming inspection records. Do not market or alter goods until the incoming check is complete.",
+          "For repeat orders, record a product reference, approved sample, unit rate and production timeline. A private-label relationship works best when both sides communicate changes before they affect production.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the typical MOQ for private-label pattu pavada?",
+        a: "MOQ depends on the manufacturer, design, custom packaging and label requirements. Confirm current terms in a written quote.",
+      },
+      {
+        q: "Can a boutique add its own label to a pattu pavada?",
+        a: "Private labels may be possible if the manufacturer confirms feasible label placement, minimum quantity and label production requirements.",
+      },
+      {
+        q: "What should be approved before private-label production?",
+        a: "Approve the sample, size chart, fabric, colour, labels, packaging, unit price, MOQ, delivery estimate and defect process.",
+      },
+    ],
+  },
+  {
+    slug: "pattu-pavada-manufacturer-selection",
+    primaryKeyword: "pattu pavada manufacturer selection",
+    title: "How to Choose a Pattu Pavada Manufacturer",
+    description:
+      "Evaluate a pattu pavada or pattu langa manufacturer using manufacturing capability, samples, specifications, MOQ, quality and terms.",
+    intro:
+      "Families and boutiques need different evidence when choosing a pattu pavada manufacturer, but both benefit from clear specifications and direct answers. The most useful supplier is not necessarily the one with the lowest headline price. It is the one that can explain product details, verify quality, meet a realistic timeline and handle problems transparently.",
+    sections: [
+      {
+        heading: "Verify direct manufacturing capability",
+        paragraphs: [
+          "Ask how the garment is made, whether fabric selection, cutting, stitching and finishing are handled directly or outsourced, and who performs quality checks. A manufacturer should explain the process without exaggerating. Process photographs and clear descriptions can help, but they do not replace direct communication.",
+          "For Pattu Pavadas, manufacturing information is available on the [manufacturing page](/manufacturing). Families can also visit the [contact page](/contact) to ask about current products and direct supply.",
+        ],
+      },
+      {
+        heading: "Review product specifications",
+        paragraphs: [
+          "Request fabric, lining, included pieces, measurements, border, finish and care details for a specific design. Confirm whether a pattu pavada listing includes a blouse or whether other regional names refer to different configurations. A useful supplier response is specific and written.",
+          "Ask for current photographs and close-up details of stitching or zari. Avoid comparing unrelated products under the same broad label. Use [Pattu Pavada Product Guide](/blog/pattu-pavada-price-guide) as a checklist for complete quote comparison.",
+        ],
+      },
+      {
+        heading: "Check samples and quality controls",
+        paragraphs: [
+          "Request a sample, approved measurement card or production photograph where available. Inspect stitching, closures, hems, lining and embellishment attachment. Agree what counts as an acceptable minor variation. For larger orders, clarify whether incoming and pre-dispatch checks are available.",
+          "A supplier should explain what happens after a defect or shortage is reported. Record the reporting period, evidence and remedy. A transparent process is more valuable than an untestable quality claim.",
+        ],
+      },
+      {
+        heading: "Compare commercial terms",
+        paragraphs: [
+          "Compare MOQ, mixed styles, size mix, unit cost, freight, taxes, payment conditions, production time and repeat availability. Ask whether prices are for a complete set or individual pieces. Confirm whether the quote is valid only for current stock or for made-to-order production.",
+          "Trade buyers can review the [wholesale page](/b2b) and send an exact quantity, size mix and destination postcode. A complete written quote makes it easier to compare one manufacturer fairly with another.",
+        ],
+      },
+      {
+        heading: "Choose for long-term reliability",
+        paragraphs: [
+          "Communication, repeat availability and consistent finishing matter as much as the first sample. Start with a realistic test order when appropriate, inspect it, and discuss the result before expanding. Keep records of product references and written approvals.",
+          "A good manufacturing relationship should be able to explain limitations as clearly as capabilities. For boutique, export or bulk orders, ask for a direct contact, order status process and delivery assumptions before committing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How can I verify a pattu pavada manufacturer?",
+        a: "Ask for manufacturing process details, current samples or photographs, product specifications, quality controls, written terms and reliable contact information.",
+      },
+      {
+        q: "What matters more than the lowest wholesale price?",
+        a: "Specifications, consistency, quality checks, total landed cost, communication, lead time and defect handling often determine real value.",
+      },
+      {
+        q: "Should I place a small first order?",
+        a: "A small test order can help evaluate product quality, communication and repeatability. Confirm that the first order represents the same process used for larger orders.",
+      },
+    ],
+  },
+  {
+    slug: "pattu-pavada-export-orders",
+    primaryKeyword: "pattu pavada export supplier",
+    title: "Pattu Pavada Export Orders: What Buyers Should Confirm",
+    description:
+      "Plan international pattu pavada, pattu langa and private-label export orders by confirming quantity, packaging, documents and delivery terms.",
+    intro:
+      "Export buyers need more than product photographs and a unit price. An international pattu pavada or pattu langa order should have confirmed specifications, quantity, label and packaging requirements, commercial terms and logistics responsibilities. This guide gives boutiques and distributors a practical export checklist.",
+    sections: [
+      {
+        heading: "Define the complete assortment",
+        paragraphs: [
+          "Agree designs, sizes, colour combinations, quantity, fabric description and included pieces. For a mixed assortment, specify the quantity of each style and size. Confirm whether product names correspond to the same regional outfit and whether blouses or davanis are included.",
+          "Save approved photographs and a written size and quantity schedule. This becomes the reference for packing and shipment inspection.",
+        ],
+      },
+      {
+        heading: "Approve samples and quality tolerances",
+        paragraphs: [
+          "An export buyer should approve a sample or detailed pre-production reference before mass production. Review fit, finish, stitching, lining and border quality. Discuss acceptable colour, pattern placement and minor finishing variation in advance.",
+          "Confirm any pre-dispatch photograph or inspection process and who bears the cost. Keep a documented approved sample for future repeat shipments.",
+        ],
+      },
+      {
+        heading: "Confirm export packaging and labels",
+        paragraphs: [
+          "Specify individual packing, size labels, hang tags, carton counts, outer marking and barcodes if used. Confirm whether care labels and country-of-origin markings are required for the destination. Packaging artwork and materials should be approved before packing begins.",
+          "Discuss the effect of packaging on the garment, including folds, moisture protection and embellishments. Confirm that cartons are marked consistently with the packing list.",
+        ],
+      },
+      {
+        heading: "Agree commercial and logistics terms",
+        paragraphs: [
+          "A written export quote should identify currency, unit price, minimum quantity, payment terms, freight, insurance responsibility and any taxes or service charges. Agree whether the seller ships to a forwarder, port or another location, and use clear Incoterms only if both parties understand them.",
+          "Confirm production and dispatch estimates separately. Export documentation, courier or freight timing can require additional preparation. The [B2B wholesale page](/b2b) is the starting point for discussing bulk or export requirements.",
+        ],
+      },
+      {
+        heading: "Inspect, document and plan reorders",
+        paragraphs: [
+          "Check quantity, assortment, condition and labels against the packing list promptly. Photograph discrepancies and provide them to the supplier with the order reference. Do not alter or resell affected goods until the issue is reviewed.",
+          "Retain the approved sample, purchase order, specifications and courier documents for repeat orders. A consistent record helps a distributor reorder exact colours and sizes and evaluate future inventory plans.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can Pattu Pavadas be exported internationally?",
+        a: "International supply may be possible for bulk and trade orders. Confirm the product, quantity, shipping terms, packaging and export documentation before payment.",
+      },
+      {
+        q: "What should an export quotation include?",
+        a: "It should include the exact products, quantity, unit price, payment terms, packaging, freight responsibilities, taxes or charges, and dispatch assumptions.",
+      },
+      {
+        q: "Is one sample enough for an export order?",
+        a: "An approved sample or detailed production reference is important, but it should be combined with written specifications, quality checks and a packing record.",
+      },
+    ],
+  },
 ];

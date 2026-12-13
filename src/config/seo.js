@@ -500,6 +500,7 @@ export const articleSchema = (path = "/blog") => {
     description: route.description,
     image: absAsset("/img13.avif"),
     inLanguage: "en-IN",
+    datePublished: route.article?.publishedAt,
     dateModified: route.article?.updatedAt,
     author: {
       "@type": "Organization",
