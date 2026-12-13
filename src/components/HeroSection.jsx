@@ -190,9 +190,9 @@ export default function HeroSection() {
             }}
             className="mt-7 sm:mt-16 font-display font-medium text-cream leading-[1.02] text-balance text-2xl sm:text-5xl lg:text-6xl xl:text-6xl"
           >
-            Pattu Pavada Manufacturer
+            Pattu Pavadas
             <br />
-            serving Customers Across India
+            Traditional Ethnic Wear for Girls
           </motion.h1>
 
           {/* Description */}
@@ -221,7 +221,7 @@ export default function HeroSection() {
           >
             {/* Manufacturing Button */}
             <a
-              href="/contact"
+              href="/manufacturing"
               className="group inline-flex items-center justify-center gap-2 rounded-sm bg-gold-light text-wine-dark px-5 sm:px-8 py-3 sm:py-4 font-body text-xs sm:text-sm font-semibold tracking-wide hover:bg-cream transition-colors"
             >
               Explore Our Manufacturing

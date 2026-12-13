@@ -6,10 +6,12 @@ Primary targets are intentionally distinct in `src/config/seo.js`:
 
 | Route | Primary keyword |
 | --- | --- |
-| `/` | pattu pavada manufacturer India |
+| `/` | pattu pavadas |
 | `/b2c` | pattu pavada for girls |
 | `/b2b` | pattu pavada wholesale |
-| `/collection` | pattu langa collection |
+| `/collection` | pattu pavada and pattu langa catalogue |
+| `/collections/pattu-pavada` | pattu pavada collection |
+| `/collections/pattu-langa` | pattu langa for girls |
 | `/manufacturing` | pattu pavada manufacturing India |
 | `/blog` | pattu pavada guides |
 | `/contact` | pattu pavada online India |
@@ -37,9 +39,9 @@ JPEG format for reliable social previews.
 2. Verify the business coordinates in `src/config/seo.js` and provide verified
    opening hours before adding `openingHoursSpecification`. Hours are currently
    omitted rather than guessed.
-3. Configure the production host to permanently redirect `www.pattupavadas.com`
-   to `pattupavadas.com`, serve the prerendered route folders and return
-   `dist/404.html` for unknown paths.
+3. Keep `www.pattupavadas.com` as the canonical host and permanently redirect
+   `pattupavadas.com` to `www.pattupavadas.com`. Serve the prerendered route
+   folders and return `dist/404.html` for unknown paths.
 4. Submit `https://www.pattupavadas.com/sitemap.xml` in Google Search Console and
    Bing Webmaster Tools.
 5. Create or claim the Google Business Profile and match its public name,

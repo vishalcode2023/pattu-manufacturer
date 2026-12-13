@@ -116,12 +116,12 @@ const kw = (...groups) => uniq([...groups.flat(), ...KEYWORD_VARIANTS]).join(", 
 
 export const ROUTES = {
   "/": {
-    primaryKeyword: "pattu pavada manufacturer India",
+    primaryKeyword: "pattu pavadas",
     preloadImage: "/Landing_Page.avif",
     preloadImageMobile: "/Landing_Pagemob.avif",
-    title: "Pattu Pavada Manufacturer & Wholesale | Pattu Pavadas",
+    title: "Pattu Pavadas | Traditional Girls' Ethnic Wear",
     description:
-      "Pattu pavada manufacturer supplying pattu langa and girls' festive wear across India. Explore retail, wholesale and bulk orders from Ethnic Collections.",
+      "Discover traditional Pattu Pavadas for girls from Ethnic Collections. Explore pattu pavada and pattu langa styles, size guides, retail availability and delivery across India.",
     keywords: kw(
       KEYWORDS.core,
       KEYWORDS.wholesale.slice(0, 10),
@@ -163,10 +163,10 @@ export const ROUTES = {
     ],
   },
   "/collection": {
-    primaryKeyword: "pattu langa collection",
-    title: "Pattu Langa & Pavada Collection | Pattu Pavadas",
+    primaryKeyword: "pattu pavada and pattu langa catalogue",
+    title: "Full Pattu Pavada & Pattu Langa Collection | Pattu Pavadas",
     description:
-      "Explore pattu pavada, pattu langa and pavadai sattai styles for girls. South Indian festive wear, delivered to customers across India.",
+      "Browse the full Pattu Pavada and Pattu Langa catalogue, with style details and enquiries for availability and bulk supply.",
     keywords: kw(KEYWORDS.core, KEYWORDS.retail.slice(0, 8)),
     changefreq: "weekly",
     priority: "0.8",
@@ -285,10 +285,10 @@ export const ROUTES = {
     ],
   },
   "/collections/pattu-langa": {
-    primaryKeyword: "pattu langa collection",
-    title: "Pattu Langa & Langa Blouse Collection",
+    primaryKeyword: "pattu langa for girls",
+    title: "Pattu Langa Collection for Girls | Pattu Pavadas",
     description:
-      "Explore pattu langa and langa blouse styles for girls, with pattu pavada regional terminology and trade enquiry support.",
+      "Explore pattu langa and langa blouse styles for girls, with regional terminology and retail or trade enquiry support across India.",
     keywords: "pattu langa collection, langa blouse collection, uddalanga collection",
     changefreq: "weekly",
     priority: "0.8",
