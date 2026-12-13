@@ -107,45 +107,6 @@ const ASSURANCES = [
   },
 ];
 
-const COLLECTION_ITEMS = [
-  {
-    key: "pattuPavada",
-    title: "Pattu Pavada",
-    region: "Traditional Collection",
-    description:
-      "Beautiful silk pavadas with elegant zari borders, designed for festivals, weddings and special occasions.",
-    priceFrom: "₹850",
-    popular: true,
-  },
-  {
-    key: "pattuLanga",
-    title: "Pattu Langa",
-    region: "Premium Collection",
-    description:
-      "Elegant traditional langas crafted with rich silk fabrics and beautiful traditional detailing.",
-    priceFrom: "₹950",
-    popular: true,
-  },
-  {
-    key: "langaBlouse",
-    title: "Langa Blouse",
-    region: "Blouse Collection",
-    description:
-      "Beautifully finished blouse designs created to pair perfectly with pattu langas and pavadas.",
-    priceFrom: "₹650",
-    popular: false,
-  },
-  {
-    key: "uddalanga",
-    title: "Uddalanga",
-    region: "Traditional Collection",
-    description:
-      "Traditional ethnic wear inspired by South Indian craftsmanship and festive dressing.",
-    priceFrom: "₹800",
-    popular: false,
-  },
-];
-
 /* -------------------------------------------------------------------------- */
 /* HERO IMAGE SLIDER */
 /* -------------------------------------------------------------------------- */
@@ -159,13 +120,6 @@ const HERO_IMAGES = ["/whole1.avif", "/whole2.avif", "/whole3.avif"];
 /* -------------------------------------------------------------------------- */
 /* COLLECTION IMAGES */
 /* -------------------------------------------------------------------------- */
-
-const COLLECTION_IMAGES = {
-  pattuPavada: "/EC_01.avif",
-  pattuLanga: "/EC_02.avif",
-  langaBlouse: "/EC_03.avif",
-  uddalanga: "/EC_04.avif",
-};
 
 const STEPS = [
   {

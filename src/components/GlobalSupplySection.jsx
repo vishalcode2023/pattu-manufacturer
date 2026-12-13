@@ -12,6 +12,8 @@ export default function GlobalSupplySection() {
         <img
           src={IMAGES.globalSupply.src}
           alt={IMAGES.globalSupply.alt}
+          width="1122"
+          height="1402"
           className="w-full h-full object-cover"
           loading="lazy"
         />

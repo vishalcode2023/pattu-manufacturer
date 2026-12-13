@@ -8,6 +8,7 @@ import CollectionsFull from "../components/CollectionsFull";
 import ContactSection from "../components/ContactSection";
 import Manufacturing from "../components/Manufacturing";
 import Blog from "../pages/Blog";
+import PolicyPage from "../pages/PolicyPage";
 import NotFound from "../pages/NotFound";
 
 const LazyBlogPost = lazy(() => import("../pages/BlogPost"));
@@ -32,6 +33,9 @@ const MainRouter = ({ prerenderBlogPost }) => {
       <Route path="/manufacturing" element={<Manufacturing />} />
       <Route path="/collection" element={<CollectionsFull />} />
       <Route path="/contact" element={<ContactSection />} />
+      <Route path="/privacy" element={<PolicyPage type="privacy" />} />
+      <Route path="/terms" element={<PolicyPage type="terms" />} />
+      <Route path="/shipping-returns" element={<PolicyPage type="shipping-returns" />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   );

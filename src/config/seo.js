@@ -119,7 +119,7 @@ export const ROUTES = {
     primaryKeyword: "pattu pavada manufacturer India",
     preloadImage: "/Landing_Page.avif",
     preloadImageMobile: "/Landing_Pagemob.avif",
-    title: "Pattu Pavada Manufacturer & Wholesale Supplier Across India | Pattu Pavadas",
+    title: "Pattu Pavada Manufacturer & Wholesale | Pattu Pavadas",
     description:
       "Pattu pavada manufacturer supplying pattu langa and girls' festive wear across India. Explore retail, wholesale and bulk orders from Ethnic Collections.",
     keywords: kw(
@@ -129,6 +129,7 @@ export const ROUTES = {
     ),
     changefreq: "weekly",
     priority: "1.0",
+    lastmod: "2026-12-13",
     breadcrumb: [["Home", "/"]],
   },
   "/b2b": {
@@ -140,6 +141,7 @@ export const ROUTES = {
     keywords: kw(KEYWORDS.wholesale, KEYWORDS.core.slice(0, 8)),
     changefreq: "weekly",
     priority: "0.9",
+    lastmod: "2026-12-13",
     breadcrumb: [
       ["Home", "/"],
       ["Wholesale Pattu Pavada", "/b2b"],
@@ -154,6 +156,7 @@ export const ROUTES = {
     keywords: kw(KEYWORDS.retail, KEYWORDS.core.slice(0, 10)),
     changefreq: "weekly",
     priority: "0.9",
+    lastmod: "2026-12-13",
     breadcrumb: [
       ["Home", "/"],
       ["Shop Pattu Pavada", "/b2c"],
@@ -161,12 +164,13 @@ export const ROUTES = {
   },
   "/collection": {
     primaryKeyword: "pattu langa collection",
-    title: "Pattu Langa & Pattu Pavada Collection",
+    title: "Pattu Langa & Pavada Collection | Pattu Pavadas",
     description:
       "Explore pattu pavada, pattu langa and pavadai sattai styles for girls. South Indian festive wear, delivered to customers across India.",
     keywords: kw(KEYWORDS.core, KEYWORDS.retail.slice(0, 8)),
     changefreq: "weekly",
     priority: "0.8",
+    lastmod: "2026-12-13",
     breadcrumb: [
       ["Home", "/"],
       ["Collection", "/collection"],
@@ -174,7 +178,7 @@ export const ROUTES = {
   },
   "/manufacturing": {
     primaryKeyword: "pattu pavada manufacturing India",
-    title: "Pattu Pavada Manufacturing & Supply Across India",
+    title: "Pattu Pavada Manufacturing & Supply | Pattu Pavadas",
     description:
       "See how we make pattu pavada, pattu langa and langa blouse sets, from fabric selection through finishing and quality checks, for customers across India.",
     keywords: kw(
@@ -190,6 +194,7 @@ export const ROUTES = {
     ),
     changefreq: "monthly",
     priority: "0.7",
+    lastmod: "2026-12-13",
     breadcrumb: [
       ["Home", "/"],
       ["Manufacturing", "/manufacturing"],
@@ -213,6 +218,7 @@ export const ROUTES = {
     ),
     changefreq: "monthly",
     priority: "0.6",
+    lastmod: "2026-12-13",
     ogType: "website",
     breadcrumb: [
       ["Home", "/"],
@@ -221,7 +227,7 @@ export const ROUTES = {
   },
   "/contact": {
     primaryKeyword: "pattu pavada online India",
-    title: "Pattu Pavada Manufacturer & Online Orders Across India",
+    title: "Pattu Pavada Orders & Contact | Pattu Pavadas",
     description:
       "Order pattu pavada from Ethnic Collections with retail and wholesale delivery across India. Call or WhatsApp 9916760001 to enquire.",
     keywords: kw(
@@ -235,10 +241,44 @@ export const ROUTES = {
     ),
     changefreq: "yearly",
     priority: "0.6",
+    lastmod: "2026-12-13",
     breadcrumb: [
       ["Home", "/"],
       ["Contact", "/contact"],
     ],
+  },
+  "/privacy": {
+    primaryKeyword: "Pattu Pavadas privacy policy",
+    title: "Privacy Policy | Pattu Pavadas",
+    description:
+      "Read how Pattu Pavadas handles website, enquiry, WhatsApp and contact information submitted through this website.",
+    keywords: "Pattu Pavadas privacy policy, website privacy",
+    changefreq: "yearly",
+    priority: "0.3",
+    lastmod: "2026-12-13",
+    breadcrumb: [["Home", "/"], ["Privacy Policy", "/privacy"]],
+  },
+  "/terms": {
+    primaryKeyword: "Pattu Pavadas terms",
+    title: "Terms of Use | Pattu Pavadas",
+    description:
+      "Read the website terms, product information notice and ordering terms for Pattu Pavadas and Ethnic Collections.",
+    keywords: "Pattu Pavadas terms of use, ordering terms",
+    changefreq: "yearly",
+    priority: "0.3",
+    lastmod: "2026-12-13",
+    breadcrumb: [["Home", "/"], ["Terms of Use", "/terms"]],
+  },
+  "/shipping-returns": {
+    primaryKeyword: "Pattu Pavada shipping and returns",
+    title: "Shipping & Returns | Pattu Pavadas",
+    description:
+      "Review Pattu Pavadas dispatch, delivery, inspection, cancellation and defect reporting information for orders.",
+    keywords: "Pattu pavada shipping, returns and exchanges",
+    changefreq: "monthly",
+    priority: "0.4",
+    lastmod: "2026-12-13",
+    breadcrumb: [["Home", "/"], ["Shipping & Returns", "/shipping-returns"]],
   },
   ...Object.fromEntries(
     BLOG_POST_METADATA.map((post) => {
@@ -269,7 +309,7 @@ export const ROUTES = {
 };
 
 // ---------------------------------------------------------------------------
-// FAQ (rendered visibly on the home page AND emitted as FAQPage schema)
+// FAQ content rendered visibly on the home page.
 // ---------------------------------------------------------------------------
 
 export const FAQS = [
@@ -387,16 +427,6 @@ export const breadcrumbSchema = (items) => ({
   })),
 });
 
-export const faqSchema = (faqs = FAQS) => ({
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map(({ q, a }) => ({
-    "@type": "Question",
-    name: q,
-    acceptedAnswer: { "@type": "Answer", text: a },
-  })),
-});
-
 export const categoryCollectionSchema = (path) => ({
   "@context": "https://schema.org",
   "@type": "CollectionPage",
@@ -460,30 +490,37 @@ export const individualProductSchema = ({
   };
 };
 
-export const articleSchema = (path = "/blog") => ({
-  "@context": "https://schema.org",
-  "@type": "Article",
-  mainEntityOfPage: absUrl(path),
-  headline: ROUTES[path].title,
-  description: ROUTES[path].description,
-  image: absAsset("/img13.avif"),
-  inLanguage: "en-IN",
-  author: { "@id": `${SITE_URL}/#organization` },
-  publisher: { "@id": `${SITE_URL}/#organization` },
-});
+export const articleSchema = (path = "/blog") => {
+  const route = ROUTES[path];
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    mainEntityOfPage: absUrl(path),
+    headline: route.title,
+    description: route.description,
+    image: absAsset("/img13.avif"),
+    inLanguage: "en-IN",
+    dateModified: route.article?.updatedAt,
+    author: {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: LEGAL_NAME,
+    },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+  };
+};
 
 // All JSON-LD blocks for a route
 export function schemasFor(path) {
   const r = getRouteSeo(path);
   const out = [organizationSchema(), websiteSchema()];
   if (r.breadcrumb && r.breadcrumb.length > 1) out.push(breadcrumbSchema(r.breadcrumb));
-  if (path === "/") out.push(faqSchema(), categoryCollectionSchema(path));
+  if (path === "/") out.push(categoryCollectionSchema(path));
   if (path === "/collection" || path === "/b2c" || path === "/b2b") {
     out.push(categoryCollectionSchema(path));
   }
   if (r.article) {
     out.push(articleSchema(path));
-    out.push(faqSchema(r.article.faqs));
   }
   return out;
 }

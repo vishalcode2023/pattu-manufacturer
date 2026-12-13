@@ -94,56 +94,6 @@ const STEPS = [
    COLLECTION ITEMS
 ========================================================= */
 
-const COLLECTION_ITEMS = [
-  {
-    key: "pattuPavada",
-    title: "Pattu Pavada",
-    region: "Tamil Nadu",
-    description:
-      "Traditional silk pavada with detailed zari border. Available in a wide range of colours and sizes for girls aged 2–12.",
-    priceFrom: "₹850",
-    popular: true,
-  },
-  {
-    key: "pattuLanga",
-    title: "Pattu Langa",
-    region: "Andhra & Telangana",
-    description:
-      "Elegant langa designed for weddings, festivals and special occasions. Rich silk with traditional craftsmanship.",
-    priceFrom: "₹950",
-    popular: false,
-  },
-  {
-    key: "langaBlouse",
-    title: "Langa Blouse",
-    region: "All Regions",
-    description:
-      "Beautifully crafted blouse sets with hand detailing, finished to pair perfectly with every langa and pavada.",
-    priceFrom: "₹650",
-    popular: false,
-  },
-  {
-    key: "uddalanga",
-    title: "Uddalanga",
-    region: "Karnataka",
-    description:
-      "Traditional Karnataka-inspired ethnic wear, manufactured with the same craftsmanship the region has trusted for generations.",
-    priceFrom: "₹800",
-    popular: false,
-  },
-];
-
-/* =========================================================
-   VIDEO MAP
-========================================================= */
-
-const VIDEO_MAP = {
-  pattuPavada: "/EC_Reel_5.mp4",
-  pattuLanga: "/EC_Reel_7.mp4",
-  langaBlouse: "/EC_Reel_8.mp4",
-  uddalanga: "/EC_Reel_5.mp4",
-};
-
 /* =========================================================
    PRODUCTS
 ========================================================= */

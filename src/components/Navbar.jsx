@@ -69,7 +69,7 @@ export default function Navbar({ variant = "dark" }) {
           to="/"
           onClick={handleNavClick}
           className="flex items-center gap-3 leading-none group"
-          aria-label={`${BRAND_NAME} â€” home`}
+          aria-label={`${BRAND_NAME} — home`}
         >
           {/* Logo */}
           <img

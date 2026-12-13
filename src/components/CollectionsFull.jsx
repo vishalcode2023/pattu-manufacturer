@@ -34,7 +34,7 @@ export default function CollectionsFull() {
           ===================================================== */}
 
           <img
-            src="/border.png"
+            src="/border.webp"
             alt=""
             aria-hidden="true"
             className="pointer-events-none absolute top-25 left-0 z-0 w-32 rotate-0 opacity-70 sm:w-40"
@@ -45,7 +45,7 @@ export default function CollectionsFull() {
           ===================================================== */}
 
           <img
-            src="/border.png"
+            src="/border.webp"
             alt=""
             aria-hidden="true"
             className="pointer-events-none absolute bottom-0 right-0 z-0 w-32 rotate-180 opacity-70 sm:w-40"
@@ -121,6 +121,10 @@ export default function CollectionsFull() {
                           <img
                             src={image?.src}
                             alt={image?.alt || item.title}
+                            width="1122"
+                            height="1402"
+                            loading="lazy"
+                            decoding="async"
                             className="w-full h-[380px] sm:h-[440px] object-cover grayscale-[10%] saturate-[0.92] contrast-[1.05] transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                           />
                         )}

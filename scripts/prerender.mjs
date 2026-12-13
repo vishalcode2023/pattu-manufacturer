@@ -146,7 +146,7 @@ const urls = Object.entries(ROUTES)
   .map(
     ([path, r]) => `  <url>
     <loc>${absUrl(path)}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${r.lastmod || today}</lastmod>
     <changefreq>${r.changefreq}</changefreq>
     <priority>${r.priority}</priority>
   </url>`,

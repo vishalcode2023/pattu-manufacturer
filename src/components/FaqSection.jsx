@@ -2,7 +2,7 @@ import { ChevronDown } from "lucide-react";
 import { Eyebrow, ZariDivider } from "./Decorative";
 import { FAQS } from "../config/seo";
 
-/** Visible FAQ — the same content is emitted as FAQPage JSON-LD (see config/seo.js). */
+/** Visible FAQ content. FAQPage JSON-LD is omitted for commercial eligibility. */
 export default function FaqSection() {
   return (
     <section

@@ -131,7 +131,7 @@ export default function Footer() {
       <div className="border-t border-charcoal/10">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 py-6 flex flex-col lg:flex-row items-center justify-between gap-4 font-body text-xs text-charcoal/60">
           <p className="text-center lg:text-left">
-            Â© {year} {BRAND_NAME}. All rights reserved.
+            © {year} {BRAND_NAME}. All rights reserved.
           </p>
           <ul className="flex flex-wrap items-center justify-center gap-5 sm:gap-6">
             <li>
@@ -142,6 +142,21 @@ export default function Footer() {
             <li>
               <Link to="/b2c" className="hover:text-wine transition-colors">
                 Shop Direct
+              </Link>
+            </li>
+            <li>
+              <Link to="/privacy" className="hover:text-wine transition-colors">
+                Privacy
+              </Link>
+            </li>
+            <li>
+              <Link to="/terms" className="hover:text-wine transition-colors">
+                Terms
+              </Link>
+            </li>
+            <li>
+              <Link to="/shipping-returns" className="hover:text-wine transition-colors">
+                Shipping &amp; Returns
               </Link>
             </li>
           </ul>

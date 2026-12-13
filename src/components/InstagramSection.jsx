@@ -1,6 +1,3 @@
-import { motion } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
-import { IMAGES } from "../config/images";
 import { CONTACT, RETAIL_COUNTER } from "../config/site";
 import { SectionHeading, InstagramGlyph } from "./Decorative";
 

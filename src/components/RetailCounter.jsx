@@ -1,8 +1,7 @@
 import { motion } from "framer-motion";
 import { MapPin, Phone, Video, Truck } from "lucide-react";
-import { IMAGES } from "../config/images";
-import { RETAIL_COUNTER, CONTACT, getWhatsAppLink } from "../config/site";
-import { Eyebrow, ZariDivider, InstagramGlyph } from "./Decorative";
+import { RETAIL_COUNTER, getWhatsAppLink } from "../config/site";
+import { Eyebrow, ZariDivider } from "./Decorative";
 
 const FEATURES = [
   { icon: MapPin, label: "Individual purchases, in person" },
