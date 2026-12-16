@@ -12,6 +12,7 @@ export default function SeoLandingPage({
   imageAlt,
   sections,
   related,
+  contactDetails,
 }) {
   const trackEnquiry = () =>
     track("seo_enquiry_click", { page: window.location.pathname, channel: "whatsapp" });
@@ -74,6 +75,29 @@ export default function SeoLandingPage({
               )}
             </section>
           ))}
+
+          {contactDetails && (
+            <section className="mt-12 border-t border-gold-pale pt-8">
+              <h2 className="font-display text-2xl text-wine-dark sm:text-3xl">
+                Visit {contactDetails.name} in Mysuru
+              </h2>
+              <address className="mt-4 not-italic font-body leading-7 text-charcoal/80">
+                {contactDetails.name}
+                {contactDetails.addressLines.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </address>
+              <p className="mt-4 font-body leading-7 text-charcoal/80">
+                Call{" "}
+                <a className="font-semibold text-wine underline" href={contactDetails.phoneHref}>
+                  {contactDetails.phone}
+                </a>{" "}
+                to confirm current opening hours, product availability and directions.
+              </p>
+            </section>
+          )}
 
           {related?.length > 0 && (
             <nav aria-label="Related pages" className="mt-12 border-t border-gold-pale pt-8">

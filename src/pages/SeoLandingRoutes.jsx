@@ -1,4 +1,5 @@
 import SeoLandingPage from "./SeoLandingPage";
+import { CONTACT, RETAIL_COUNTER } from "../config/site";
 
 const wholesaleRelated = [
   { to: "/b2b", label: "Wholesale pattu pavada" },
@@ -211,23 +212,28 @@ export function MysuruLocationPage() {
   return (
     <SeoLandingPage
       eyebrow="Mysuru, Karnataka"
-      title="Pattu Pavada Manufacturer in Mysuru"
-      intro="Pattu Pavadas and the Ethnic Collections retail counter serve families, boutiques and trade buyers from Mysuru, Karnataka, with individual and wholesale enquiries."
+      title="Pattu Pavada & Girls' Traditional Wear Shop in Mysuru"
+      intro="Visit Ethnic Collections in Jayalakshmipuram for individual enquiries about pattu pavada, pattu langa and girls' traditional outfits. Families can check current styles, sizes and availability directly; boutiques and trade buyers can contact the manufacturer about wholesale."
       image="/whole1.avif"
-      imageAlt="Pattu pavada and pattu langa styles available near Mysuru"
+      imageAlt="Pattu pavada and pattu langa styles available at Ethnic Collections in Mysuru"
+      contactDetails={{
+        name: RETAIL_COUNTER.name,
+        addressLines: RETAIL_COUNTER.addressLines,
+        phone: CONTACT.phone,
+        phoneHref: `tel:+${CONTACT.whatsappNumber}`,
+      }}
       sections={[
         {
-          heading: "Retail and wholesale enquiries",
+          heading: "Pattu pavada and girls' traditional wear in Mysuru",
           paragraphs: [
-            "The retail counter can be contacted for current product availability, in-person assistance and retail order information. Wholesale buyers can discuss pattu pavada, pattu langa, langa blouse, size runs and bulk requirements directly.",
-            "Visitors should confirm current opening hours and whether a specific design or size is available before making a journey.",
+            "The retail counter welcomes individual enquiries about pattu pavada, pattu langa and related South Indian girls' ethnic wear. Ask about current designs, sizes, colours and in-store availability before visiting.",
+            "Wholesale buyers can ask separately about size runs and bulk requirements.",
           ],
         },
         {
-          heading: "Mysuru retail address",
+          heading: "Visit the Ethnic Collections retail counter",
           paragraphs: [
-            "Ethnic Collections, 1 & 2, Sri Kuvempu Vidhyavardhaka Trust, Kalidasa Road, Jayalakshmipuram, Mysuru, Karnataka 570012, India.",
-            "The counter supports individual purchases, in-person assistance and phone or video-call product viewing. Dispatch and delivery options should be confirmed separately.",
+            "The counter supports individual purchases, in-person assistance and phone or video-call product viewing. Delivery options and current stock should be confirmed with the team.",
           ],
         },
       ]}

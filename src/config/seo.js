@@ -156,7 +156,7 @@ export const ROUTES = {
     keywords: kw(KEYWORDS.retail, KEYWORDS.core.slice(0, 10)),
     changefreq: "weekly",
     priority: "0.9",
-    lastmod: "2026-12-13",
+    lastmod: "2026-12-16",
     breadcrumb: [
       ["Home", "/"],
       ["Shop Pattu Pavada", "/b2c"],
@@ -315,14 +315,14 @@ export const ROUTES = {
     ],
   },
   "/locations/mysuru": {
-    primaryKeyword: "pattu pavada manufacturer Mysuru",
-    title: "Pattu Pavada Manufacturer Mysuru",
+    primaryKeyword: "pattu pavada shop in Mysuru",
+    title: "Pattu Pavada Shop in Mysuru | Ethnic Collections",
     description:
-      "Visit or contact Pattu Pavadas and Ethnic Collections in Mysuru for pattu pavada, pattu langa, retail and wholesale enquiries.",
-    keywords: "pattu pavada Mysuru, pattu langa Mysuru, Ethnic Collections Mysuru",
+      "Visit Ethnic Collections in Mysuru for pattu pavada, pattu langa and girls' traditional wear. Call or WhatsApp to check styles, sizes and store hours.",
+    keywords: "pattu pavada shop Mysuru, girls traditional wear Mysuru, pattu langa Mysuru, Ethnic Collections Mysuru",
     changefreq: "monthly",
     priority: "0.7",
-    lastmod: "2026-12-13",
+    lastmod: "2026-12-16",
     breadcrumb: [["Home", "/"], ["Mysuru", "/locations/mysuru"]],
   },
   "/privacy": {
@@ -443,7 +443,7 @@ export function getRouteSeo(path) {
 
 export const organizationSchema = () => ({
   "@context": "https://schema.org",
-  "@type": ["ClothingStore", "LocalBusiness"],
+  "@type": "ClothingStore",
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
   alternateName: [LEGAL_NAME],
@@ -459,7 +459,6 @@ export const organizationSchema = () => ({
   email: BUSINESS.email,
   priceRange: "₹₹",
   address: { "@type": "PostalAddress", ...BUSINESS.address },
-  geo: { "@type": "GeoCoordinates", latitude: 12.3052, longitude: 76.6393 },
   areaServed: [
     { "@type": "Country", name: "India" },
     { "@type": "Place", name: "Worldwide" },

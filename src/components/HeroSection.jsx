@@ -25,15 +25,6 @@ const SLIDE_DURATION = 5000; // 5 seconds per image
 export default function HeroSection() {
   const [activeIndex, setActiveIndex] = useState(0);
 
-  // Preload images
-  useEffect(() => {
-    const isMobile = window.matchMedia("(max-width: 639px)").matches;
-    heroImages.forEach(({ desktop, mobile }) => {
-      const img = new Image();
-      img.src = isMobile ? mobile : desktop;
-    });
-  }, []);
-
   // Auto slider
   useEffect(() => {
     if (heroImages.length <= 1) return;

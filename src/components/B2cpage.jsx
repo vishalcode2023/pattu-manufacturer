@@ -374,8 +374,8 @@ export default function B2CPage() {
               className="mt-5 sm:mt-7 font-body text-cream/85 text-sm sm:text-lg leading-relaxed max-w-xl"
             >
               Pattu pavada, also called pattu pavadai, paavadai or pattu langa,
-              Explore festive girls' styles and ask
-              about sizes and delivery across India.
+              is a traditional South Indian outfit for girls. Explore festive
+              styles and ask about current sizes and delivery across India.
             </motion.p>
 
             <motion.div
